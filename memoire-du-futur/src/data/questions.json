@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "niveau": "Culture générale scientifique",
+    "note": "Une énigme par souvenir. La bonne réponse restaure l'œuvre. Les questions sont accessibles à toute personne curieuse, sans prérequis."
+  },
+  "questions": {
+    "corail-renaissance": {
+      "domaine": "Océans",
+      "enonce": "Les coraux vivent en symbiose avec de minuscules algues. Pourquoi blanchissent-ils et meurent-ils quand l'eau se réchauffe ?",
+      "choix": [
+        "Ils perdent leur pigment naturel sous l'effet de la chaleur",
+        "Ils expulsent les algues qui les nourrissent et les colorent",
+        "Ils se dissolvent chimiquement dans l'eau chaude",
+        "Ils sont mangés par des prédateurs plus actifs"
+      ],
+      "reponse": 1,
+      "explication": "Stressés par la chaleur, les coraux rejettent les algues qui vivent dans leurs tissus. Privés de leur source principale de nourriture et de couleur, ils blanchissent et finissent par mourir si l'épisode se prolonge.",
+      "indice": "Le corail vit en colocation avec des algues qui le nourrissent et le colorent. Que devient la colocation quand l'eau devient trop chaude ?"
+    },
+    "ville-eponge": {
+      "domaine": "Urbanisme",
+      "enonce": "Les « villes-éponges » s'adaptent aux pluies violentes. Quel est leur principe ?",
+      "choix": [
+        "Pomper l'eau de pluie vers l'océan le plus proche",
+        "Rendre les sols absorbants pour stocker l'eau dans la ville",
+        "Construire plus haut pour échapper aux crues",
+        "Interdire les constructions près des rivières"
+      ],
+      "reponse": 1,
+      "explication": "Toits végétalisés, trottoirs perméables, parcs creusés en bassins : au lieu de rejeter l'eau au plus vite, la ville-éponge l'absorbe, la stocke et la rend progressivement. L'inondation disparaît à la source.",
+      "indice": "Le nom dit presque tout : que fait une éponge quand on lui verse de l'eau ?"
+    },
+    "voile-solaire": {
+      "domaine": "Climat planétaire",
+      "enonce": "La Voile Solaire est placée au point de Lagrange L1, entre la Terre et le Soleil. Quel effet produit-elle ?",
+      "choix": [
+        "Elle absorbe le CO2 de l'atmosphère",
+        "Elle réfléchit une partie de la lumière du Soleil",
+        "Elle produit de l'électricité envoyée sur Terre",
+        "Elle dévie les vents solaires"
+      ],
+      "reponse": 1,
+      "explication": "En réfléchissant environ 1 % du rayonnement solaire, la voile réduit l'énergie reçue par la Terre. C'est une solution radicale, imaginée par les scientifiques pour gagner du temps pendant la décarbonation.",
+      "indice": "Une voile placée entre la Terre et le Soleil, c'est un peu comme un parasol géant."
+    },
+    "cortex-v1": {
+      "domaine": "Neurosciences",
+      "enonce": "L'implant Cortex V1 restitue la vue en stimulant directement le cerveau. Quelle région du cerveau est responsable de la vision ?",
+      "choix": [
+        "Le lobe frontal",
+        "Le lobe temporal",
+        "Le lobe occipital",
+        "Le cervelet"
+      ],
+      "reponse": 2,
+      "explication": "Le lobe occipital, à l'arrière du crâne, contient le cortex visuel. En y injectant des signaux électriques correspondant à une image, on peut créer une perception visuelle, même chez une personne aveugle.",
+      "indice": "Les images voyagent des yeux jusqu'à l'arrière du cerveau, pas vers le front."
+    },
+    "crispr-v3": {
+      "domaine": "Génétique",
+      "enonce": "CRISPR permet de modifier l'ADN avec précision. Qu'est-ce que l'ADN, exactement ?",
+      "choix": [
+        "Une protéine qui construit les cellules",
+        "Une molécule qui porte l'information génétique",
+        "Un virus présent dans toutes les cellules",
+        "Un sucre complexe qui stocke l'énergie"
+      ],
+      "reponse": 1,
+      "explication": "L'ADN est la molécule qui contient le mode d'emploi de tout être vivant. CRISPR agit comme des « ciseaux moléculaires » capables d'y couper et d'y coller des séquences précises, pour corriger une maladie héréditaire.",
+      "indice": "L'ADN, c'est le livre de recettes de chaque cellule. Et un livre, ça sert à transmettre quoi ?"
+    },
+    "exosquelette-plume": {
+      "domaine": "Robotique médicale",
+      "enonce": "L'exosquelette Plume détecte l'intention de mouvement. Comment capte-t-il les signaux du corps ?",
+      "choix": [
+        "En mesurant la chaleur de la peau",
+        "En captant les signaux électriques des muscles",
+        "En lisant les ondes cérébrales par télépathie",
+        "En écoutant la respiration"
+      ],
+      "reponse": 1,
+      "explication": "Quand on veut bouger un muscle, le cerveau envoie un courant électrique très faible dans le nerf. Des électrodes posées sur la peau détectent ce signal avant même le mouvement, et l'exosquelette amplifie l'effort.",
+      "indice": "Le cerveau commande les muscles avec de minuscules courants. Des capteurs collés sur la peau peuvent les détecter."
+    },
+    "sophia": {
+      "domaine": "Intelligence artificielle",
+      "enonce": "Sophia aide les médecins à lire les scanners. Que signifie « IA » ?",
+      "choix": [
+        "Information Automatisée",
+        "Intelligence Artificielle",
+        "Interface d'Analyse",
+        "Index Augmenté"
+      ],
+      "reponse": 1,
+      "explication": "IA signifie Intelligence Artificielle : des programmes informatiques capables de résoudre des tâches qu'on associait auparavant à l'intelligence humaine, comme reconnaître une image ou comprendre un texte.",
+      "indice": "Deux mots : l'un désigne la capacité de comprendre, l'autre ce qui est fabriqué par l'humain."
+    },
+    "babel": {
+      "domaine": "Langues du monde",
+      "enonce": "Babel traduit en direct plus de deux cents langues. Quelle est aujourd'hui la langue la plus parlée au monde comme langue maternelle ?",
+      "choix": [
+        "L'anglais",
+        "Le chinois mandarin",
+        "L'espagnol",
+        "L'hindi"
+      ],
+      "reponse": 1,
+      "explication": "Le chinois mandarin compte environ 940 millions de locuteurs natifs, devant l'espagnol et l'anglais. Si on compte toutes les personnes qui parlent une langue, y compris comme seconde langue, l'anglais arrive en tête.",
+      "indice": "Pensez au pays qui a été le plus peuplé du monde pendant des décennies, et à sa langue officielle."
+    },
+    "atlas": {
+      "domaine": "Numérique responsable",
+      "enonce": "Atlas est une IA « frugale » : elle consomme très peu d'énergie. Qu'est-ce qui, chez une IA classique, demande le plus d'électricité ?",
+      "choix": [
+        "L'affichage des résultats à l'écran",
+        "L'entraînement et le fonctionnement des réseaux de neurones",
+        "La connexion à internet",
+        "Le refroidissement de la souris"
+      ],
+      "reponse": 1,
+      "explication": "Les grands modèles d'IA nécessitent des milliers de processeurs qui tournent pendant des semaines, à l'entraînement comme à l'usage. Une IA frugale optimise ses calculs pour obtenir les mêmes résultats avec bien moins d'énergie.",
+      "indice": "Ce n'est ni l'écran ni la souris : ce sont les calculs eux-mêmes, menés pendant des semaines."
+    },
+    "aera-1": {
+      "domaine": "Physique du vol",
+      "enonce": "Aera-1 décolle à la verticale, sans piste. Quelle force doit-elle produire pour quitter le sol ?",
+      "choix": [
+        "Une force dirigée vers le haut, supérieure à son poids",
+        "Une force dirigée vers l'avant, plus rapide que le vent",
+        "Une force magnétique attirée par le sol",
+        "Une force centrifuge qui la fait tourner"
+      ],
+      "reponse": 0,
+      "explication": "Pour décoller, il faut une poussée verticale qui dépasse le poids de l'appareil. Les hélices d'Aera-1 soufflent de l'air vers le bas : par réaction, le véhicule est poussé vers le haut. C'est aussi le principe de l'hélicoptère.",
+      "indice": "Pour quitter le sol, il faut vaincre la gravité, qui tire tout vers le bas."
+    },
+    "mars-village": {
+      "domaine": "Planétologie",
+      "enonce": "Pourquoi la planète Mars apparaît-elle rouge dans le ciel ?",
+      "choix": [
+        "Son atmosphère diffuse la lumière rouge",
+        "Son sol est recouvert d'oxyde de fer, comme la rouille",
+        "Elle reflète la couleur rouge du Soleil",
+        "Ses volcans sont encore actifs et brillent"
+      ],
+      "reponse": 1,
+      "explication": "Le sol martien est riche en oxyde de fer : c'est de la rouille, exactement comme celle qui se forme sur le métal exposé à l'humidité. C'est cette poussière qui donne à Mars sa couleur caractéristique.",
+      "indice": "La même réaction chimique qu'un vieux vélo laissé sous la pluie."
+    },
+    "atmos-mars": {
+      "domaine": "Exploration spatiale",
+      "enonce": "Le Jardin d'Olympia est la première serre autonome sur Mars. Que signifie « terraformer » une planète ?",
+      "choix": [
+        "La cartographier entièrement",
+        "La rendre habitable comme la Terre",
+        "Y chercher des traces de vie passée",
+        "La photographier depuis l'orbite"
+      ],
+      "reponse": 1,
+      "explication": "« Terraformer » vient de « former une Terre » : modifier le climat, l'atmosphère et le sol d'une planète pour que des êtres humains puissent y vivre sans combinaison. C'est un projet de très longue haleine, qui commence par des serres comme celle-ci.",
+      "indice": "Décomposez le mot : « terra » veut dire Terre en latin."
+    }
+  }
+}

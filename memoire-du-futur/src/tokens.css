@@ -1,0 +1,160 @@
+/* src/tokens.css — Design system compact.
+ * Un seul endroit pour tous les choix fondamentaux : couleurs, type scale,
+ * espacements, rayons, ombres, courbes d'animation.
+ * Le reste des styles ne doit RIEN contenir en dur — tout passe par ces tokens.
+ */
+
+:root {
+  /* === Palette ===
+   * Trois dominantes : nuit profonde, ivoire, or.
+   * Les accents (holo, warn, ok) sont réservés aux signaux. */
+  --c-ink-900: #050714;       /* fond le plus profond */
+  --c-ink-800: #0a0e24;       /* arrière-plan standard */
+  --c-ink-700: #121732;       /* surface élevée */
+  --c-ink-600: #1b2242;       /* bordures */
+  --c-paper:   #f4ecd0;       /* texte principal (ivoire doux) */
+  --c-mist:    #a8b0ca;       /* texte secondaire */
+  --c-gold:    #e9c577;       /* accent principal */
+  --c-gold-d:  #b89148;       /* accent sombre */
+  --c-brass:   #9c7f3b;       /* métal brossé */
+  --c-holo:    #8ee0ff;       /* signal froid (guide, info) */
+  --c-ok:      #6ae29b;       /* succès */
+  --c-warn:    #ff7a92;       /* alerte, erreur */
+
+  /* === Typographie ===
+   * Deux familles :
+   *   - "editorial" : serif classique pour titres et narration
+   *   - "ui" : sans-serif système pour actions et données */
+  --font-editorial: Georgia, "Hoefler Text", "Baskerville", "Palatino", serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-num: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Échelle typographique (base 16, ratio 1.25) */
+  --t-xs: .75rem;      /* 12 */
+  --t-sm: .875rem;     /* 14 */
+  --t-md: 1rem;        /* 16 */
+  --t-lg: 1.125rem;    /* 18 */
+  --t-xl: 1.375rem;    /* 22 */
+  --t-2xl: 1.75rem;    /* 28 */
+  --t-3xl: 2.25rem;    /* 36 */
+  --t-4xl: 3rem;       /* 48 */
+  --t-5xl: 4rem;       /* 64 */
+  --t-display: clamp(2.5rem, 7vw, 4.5rem);
+
+  /* Letter-spacing utilitaires */
+  --ls-tight: -0.02em;
+  --ls-normal: 0;
+  --ls-wide: 0.08em;
+  --ls-wider: 0.16em;
+  --ls-widest: 0.32em;  /* pour les eyebrows en small caps */
+
+  /* Hauteurs de ligne */
+  --lh-tight: 1.1;
+  --lh-snug: 1.3;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  /* === Espacements ===
+   * Échelle compacte, basée sur 4px.
+   * Jamais d'espace en dur en-dehors de cette échelle. */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+
+  /* === Rayons ===
+   * Minimaliste : rien, doux, pilule. */
+  --r-none: 0;
+  --r-sm: 2px;
+  --r-md: 4px;
+  --r-lg: 8px;
+  --r-pill: 999px;
+
+  /* === Ombres === */
+  --sh-sm: 0 1px 2px rgba(0,0,0,.4);
+  --sh-md: 0 4px 16px rgba(0,0,0,.5);
+  --sh-lg: 0 10px 40px rgba(0,0,0,.6);
+  --sh-glow-gold: 0 0 24px rgba(233,197,119,.35);
+  --sh-glow-gold-lg: 0 0 48px rgba(233,197,119,.55);
+  --sh-glow-holo: 0 0 32px rgba(142,224,255,.3);
+
+  /* === Courbes et durées === */
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-in-out: cubic-bezier(.4, 0, .2, 1);
+  --d-fast: 150ms;
+  --d-base: 250ms;
+  --d-slow: 400ms;
+
+  /* === Alias sémantiques (à utiliser plutôt que les tokens directs) === */
+  --bg: var(--c-ink-900);
+  --surface: var(--c-ink-800);
+  --surface-elevated: var(--c-ink-700);
+  --border: var(--c-ink-600);
+  --text: var(--c-paper);
+  --text-muted: var(--c-mist);
+  --accent: var(--c-gold);
+  --accent-soft: var(--c-gold-d);
+  --focus-ring: var(--c-gold);
+
+  /* === Canaux RGB : permettent rgba(var(--x-rgb), alpha) dans les deux thèmes === */
+  --glass-rgb: 5, 8, 24;          /* fond des panneaux vitrés */
+  --accent-rgb: 233, 197, 119;    /* halos et liserés d'accent */
+  --line-rgb: 255, 255, 255;      /* filets et bordures neutres */
+  --shadow-rgb: 0, 0, 0;          /* ombres de texte */
+  --ok-rgb: 106, 226, 155;
+  --warn-rgb: 255, 122, 146;
+  --accent-hover: #fff0b0;
+  --on-accent: var(--c-ink-900);  /* texte posé sur un bouton d'accent */
+}
+
+/* === Thème « Jour 2046 » (solarpunk) ===
+ * Actif dans le musée (actes III et IV). Le vortex et le briefing restent
+ * dans la nuit futuriste : l'arrivée dans la lumière est un moment du récit.
+ * Contrastes vérifiés : encre 12,9:1, texte secondaire 5,3:1, cuivre 5,1:1. */
+.theme-day {
+  --c-ink-900: #faf7f0;   /* ivoire clair */
+  --c-ink-800: #f3efe6;   /* ivoire */
+  --c-ink-700: #e9e2d4;
+  --c-ink-600: #d6cab5;
+  --c-paper:   #22302a;   /* encre vert-noir */
+  --c-mist:    #5b6a61;
+  --c-gold:    #9a5a26;   /* cuivre profond (texte et boutons) */
+  --c-gold-d:  #8f5323;
+  --c-brass:   #b8733a;   /* cuivre décoratif */
+  --c-holo:    #2e6e69;   /* sarcelle (information) */
+  --c-ok:      #2f7a4a;
+  --c-warn:    #a83a2f;
+
+  --glass-rgb: 250, 247, 240;
+  --accent-rgb: 184, 115, 58;
+  --line-rgb: 34, 48, 42;
+  --shadow-rgb: 255, 255, 255;
+  --ok-rgb: 79, 157, 105;
+  --warn-rgb: 192, 71, 58;
+  --accent-hover: #b8733a;
+
+  --sh-sm: 0 1px 2px rgba(60, 45, 25, .12);
+  --sh-md: 0 6px 20px rgba(60, 45, 25, .14);
+  --sh-lg: 0 16px 48px rgba(60, 45, 25, .18);
+  --sh-glow-gold: 0 4px 18px rgba(184, 115, 58, .25);
+  --sh-glow-gold-lg: 0 6px 28px rgba(184, 115, 58, .35);
+  --sh-glow-holo: 0 4px 20px rgba(46, 110, 105, .18);
+
+  /* Les alias sont résolus là où ils sont déclarés : il faut les redéclarer ici,
+     sinon ils gardent les couleurs du thème nuit. */
+  --bg: var(--c-ink-900);
+  --surface: var(--c-ink-800);
+  --surface-elevated: var(--c-ink-700);
+  --border: var(--c-ink-600);
+  --text: var(--c-paper);
+  --text-muted: var(--c-mist);
+  --accent: var(--c-gold);
+  --accent-soft: var(--c-gold-d);
+  --focus-ring: var(--c-gold);
+  --on-accent: #faf7f0;
+}

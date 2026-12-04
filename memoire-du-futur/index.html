@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="description" content="Mémoire du Futur : revenu de 2046, vos souvenirs s'effacent. Résolvez les énigmes pour restaurer le musée des réussites de l'Humanité. Nuit de l'Info 2026." />
+    <meta name="theme-color" content="#0a0e24" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f7e0a3'/%3E%3Cstop offset='1' stop-color='%23c8943f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%230a0e24'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='url%28%23g%29' stroke-width='3.5'/%3E%3Cpath d='M32 17.5 35.6 28.4 46.5 32 35.6 35.6 32 46.5 28.4 35.6 17.5 32 28.4 28.4Z' fill='url%28%23g%29'/%3E%3Ccircle cx='47.5' cy='16.5' r='4' fill='%237eb2ff' stroke='%230a0e24' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <title>Mémoire du Futur — Musée des réussites de l'Humanité</title>
+  </head>
+  <body>
+    <a class="skip" id="skip-access" href="#btn-access">Aller à la visite accessible (sans 3D)</a>
+
+    <!-- Écran titre : le premier clic autorise le son et la voix -->
+    <section id="title-screen" class="hidden" aria-labelledby="title-h">
+      <canvas id="title-sky" aria-hidden="true"></canvas>
+      <div class="title-inner">
+        <p class="title-eyebrow">Nuit de l'Info 2026 · Musée des réussites de l'Humanité</p>
+        <h1 id="title-h">Mémoire du Futur</h1>
+        <p class="title-pitch">Vous revenez de 2046. Vous y avez vu tout ce que l'Humanité allait réussir.<br>Mais vos souvenirs s'effacent déjà, et seule la compréhension peut les fixer.</p>
+        <button type="button" id="btn-start" class="btn-primary">Remonter le temps</button>
+        <p id="title-nowebgl" class="title-note hidden" role="alert">Votre navigateur n'affiche pas la 3D (WebGL). La visite accessible propose les mêmes œuvres et les mêmes énigmes.</p>
+        <button type="button" id="btn-access" class="btn-ghost">Visite accessible, sans 3D ni chronomètre</button>
+        <a id="btn-projet2" href="https://to-ai-or-not-to-be.onrender.com/" target="_blank" rel="noopener noreferrer">
+          Notre deuxième projet de la Nuit de l'Info : <b>To IA or not to BE</b> <span class="arrow" aria-hidden="true">↗</span>
+          <span class="sr-only">(s'ouvre dans un nouvel onglet)</span>
+        </a>
+        <p class="title-note">🎧 Casque conseillé · environ 8 minutes · clavier, souris ou tactile</p>
+      </div>
+    </section>
+
+    <!-- ACTE I : le Tourbillon -->
+    <div id="vortex-stage" aria-hidden="true"></div>
+    <div id="vortex-ui" class="hidden">
+      <p id="vortex-caption"></p>
+      <button type="button" id="btn-skip-vortex">Passer l'introduction →</button>
+    </div>
+
+    <!-- Scène 3D du musée -->
+    <div id="stage" class="hidden" aria-hidden="true"></div>
+
+    <!-- ACTE II : scène 3D du Conservateur -->
+    <div id="briefing-stage" class="hidden" aria-hidden="true"></div>
+
+    <div id="briefing-ui" class="hidden">
+      <div id="briefing-subtitle" role="status" aria-live="polite"></div>
+      <form id="name-form" class="briefing-form" autocomplete="off">
+        <label for="visiteur-nom">Comment vous appelez-vous, voyageur&nbsp;?</label>
+        <div class="briefing-field">
+          <input type="text" id="visiteur-nom" name="visiteur-nom"
+                 maxlength="24" required placeholder="Votre nom ou prénom"
+                 aria-describedby="nom-aide" />
+          <button type="submit" id="btn-commencer" class="btn-primary">Entrer dans le musée</button>
+        </div>
+        <div class="briefing-mode-switch" role="radiogroup" aria-label="Mode de visite">
+          <button type="button" id="mode-chrono" aria-pressed="true" data-mode="chrono">
+            <b>Chronométré</b>
+            <span>5 minutes pour restaurer — tension</span>
+          </button>
+          <button type="button" id="mode-libre" aria-pressed="false" data-mode="libre">
+            <b>Libre</b>
+            <span>Sans chrono — contemplation</span>
+          </button>
+        </div>
+        <p id="nom-aide" class="briefing-aide">Votre nom sera gravé à l'entrée si vous réussissez.</p>
+        <p id="nom-erreur" class="ctx-erreur hidden" role="alert"></p>
+      </form>
+    </div>
+
+    <!-- HUD en jeu -->
+    <header id="brand" class="hud hidden">
+      <h1>MÉMOIRE DU FUTUR</h1>
+      <small id="brand-sub">2006 → 2046</small>
+    </header>
+
+    <!-- Boussole de wayfinding -->
+    <div id="compass" class="hud hidden" aria-hidden="true"></div>
+
+    <div id="hud-buttons">
+      <button type="button" id="btn-help" class="hud-round hidden" title="Revoir le tutoriel (touche H)">
+        <span aria-hidden="true">?</span><span class="sr-only">Revoir le tutoriel</span>
+      </button>
+      <button type="button" id="btn-lumen" class="hud-round hidden" aria-pressed="true" title="Fil lumineux de Lumen (touche G)">
+        <span aria-hidden="true">✧</span><span class="sr-only">Afficher ou masquer le fil lumineux de Lumen</span>
+      </button>
+      <button type="button" id="btn-sound" class="hud-round hidden" aria-pressed="true"
+              title="Couper ou rétablir le son (touche M)">
+        <span aria-hidden="true">♪</span>
+        <span class="sr-only">Couper le son</span>
+      </button>
+    </div>
+
+    <aside id="hud-right" class="hud hidden" role="status" aria-live="polite">
+      <div id="chrono" class="chrono">05:00</div>
+      <div id="counter">0 / 12 souvenirs restaurés</div>
+      <div class="bar-outer"><div id="decay-bar"></div></div>
+      <small id="bar-label">mémoire collective</small>
+    </aside>
+
+    <div id="reticle" aria-hidden="true"></div>
+    <div id="prompt" class="hud hidden" role="status" aria-live="polite"></div>
+    <div id="guide-bubble" class="hud hidden" role="status" aria-live="polite"></div>
+
+    <!-- Navigation rapide : téléportation directe aux galeries -->
+    <nav id="quick-nav" class="hud hidden" aria-label="Navigation rapide">
+      <button type="button" class="qn-hall" data-nav="hall" title="Centre">◉</button>
+      <button type="button" data-nav="climat">Climat</button>
+      <button type="button" data-nav="corps">Corps</button>
+      <button type="button" data-nav="esprit">Esprit</button>
+      <button type="button" data-nav="horizons">Horizons</button>
+    </nav>
+
+    <div id="help" class="hud hidden">
+      <strong>Avancer :</strong> Z ou ↑, ou clic au sol &nbsp;·&nbsp;
+      <strong>Regarder :</strong> glisser ou ← → &nbsp;·&nbsp;
+      <strong>Agir :</strong> Espace &nbsp;·&nbsp;
+      <strong>Aide :</strong> H
+    </div>
+
+    <!-- Tutoriel guidé par l'action -->
+    <aside id="tuto" class="hidden" role="status" aria-live="polite">
+      <p id="tuto-count" class="tuto-count"></p>
+      <h2 id="tuto-title"></h2>
+      <p id="tuto-text"></p>
+      <div class="tuto-foot">
+        <div id="tuto-dots" aria-hidden="true"></div>
+        <button type="button" id="tuto-skip">Passer le tutoriel</button>
+      </div>
+    </aside>
+
+    <!-- ACTE III : overlay énigme -->
+    <div id="quiz" class="hidden"></div>
+
+    <!-- Bandeau d'ouverture au public (acte IV) -->
+    <div id="opening-banner" class="hidden" role="status" aria-live="polite">
+      <span class="ob-mark">✦</span>
+      <div>
+        <strong id="ob-title">Le musée est ouvert au public</strong>
+        <span id="ob-sub"></span>
+      </div>
+    </div>
+
+    <!-- Barre de services du musée public -->
+    <nav id="services" class="hidden" aria-label="Services du musée">
+      <button type="button" id="btn-tour">▶ Visite guidée</button>
+      <button type="button" id="btn-expo">Exposition éphémère</button>
+      <button type="button" id="btn-insolite">Collection insolite</button>
+      <button type="button" id="btn-bilan">Mon bilan</button>
+    </nav>
+
+    <!-- Écran de bilan -->
+    <section id="end" class="hidden" role="dialog" aria-labelledby="end-title" aria-modal="true">
+      <div class="end-inner">
+        <p class="end-eyebrow" id="end-eyebrow"></p>
+        <h2 id="end-title">Souvenirs restaurés</h2>
+        <p id="end-message"></p>
+        <div class="end-stats" id="end-stats"></div>
+        <div id="end-list" class="end-list"></div>
+        <div class="end-actions">
+          <button type="button" id="btn-visiter">Visiter le musée librement</button>
+          <button type="button" id="btn-copy">Copier mon bilan</button>
+          <button type="button" id="btn-replay">Rejouer</button>
+        </div>
+        <p class="end-foot">Nuit de l'Info 2026 · Mémoire du Futur</p>
+      </div>
+    </section>
+
+    <!-- Visite accessible -->
+    <main id="a11y" class="hidden" tabindex="-1" aria-label="Visite accessible"></main>
+
+    <noscript>
+      <p style="position:fixed;inset:40% 10% auto;text-align:center;color:#f4ecd0">
+        Ce musée a besoin de JavaScript pour s'afficher.
+      </p>
+    </noscript>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

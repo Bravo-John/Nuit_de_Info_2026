@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "titre": "Mémoire du Futur",
+    "avertissement": "Toutes les inventions exposées sont fictives : ce sont des souvenirs imaginés du futur. Elles s'inscrivent dans le prolongement des défis réels de notre époque."
+  },
+  "salles": [
+    {
+      "id": "climat",
+      "titre": "Salle du Climat",
+      "theme": "Climat et Terre",
+      "decennie": "2028 — 2041",
+      "couleur": "#4f9d69",
+      "intro": "Comment l'Humanité a appris à vivre avec la Terre qui chauffait, puis à la refroidir.",
+      "defi": "Le réchauffement climatique a franchi 1,5 °C en 2030. L'Humanité a dû à la fois s'adapter et agir.",
+      "voix": "Salle du Climat. Souvenirs de la Terre qu'on a réussi à préserver, malgré tout.",
+      "gardien": {
+        "nom": "Maïa Okafor",
+        "role": "océanographe",
+        "tenue": "#3f7d55",
+        "accent": "#e8d9a8",
+        "accessoire": "chapeau",
+        "accueil": "Bienvenue dans la salle du Climat ! Trois souvenirs vous attendent ici. Si une énigme vous résiste, venez me parler.",
+        "fait": "Le saviez-vous ? Les récifs coralliens couvrent moins de 1 % des fonds marins, mais abritent environ un quart des espèces marines connues."
+      }
+    },
+    {
+      "id": "corps",
+      "titre": "Salle du Corps",
+      "theme": "Augmentation et santé",
+      "decennie": "2029 — 2040",
+      "couleur": "#d9775a",
+      "intro": "Quand la biologie et l'électronique se sont mises à dialoguer pour soigner et réparer.",
+      "defi": "Les puces intégrées, les thérapies géniques et les exosquelettes ont transformé la médecine.",
+      "voix": "Salle du Corps. Ici, la science a redonné la vue, la parole et le mouvement.",
+      "gardien": {
+        "nom": "Elias Varga",
+        "role": "neurologue",
+        "tenue": "#f4f1ea",
+        "accent": "#d9775a",
+        "accessoire": "blouse",
+        "accueil": "Salle du Corps. Ici, la médecine a appris à parler au cerveau. Un indice ? Je suis là pour ça.",
+        "fait": "Le saviez-vous ? Le cerveau humain compte environ 86 milliards de neurones."
+      }
+    },
+    {
+      "id": "esprit",
+      "titre": "Salle de l'Esprit",
+      "theme": "Intelligences",
+      "decennie": "2027 — 2039",
+      "couleur": "#5b7fbf",
+      "intro": "Des IA assistantes aux IA généralistes, le dialogue avec la machine est devenu banal.",
+      "defi": "Après ChatGPT, les IA sont devenues généralistes, utiles et, enfin, sobres.",
+      "voix": "Salle de l'Esprit. Souvenirs des outils qui ont appris à penser avec nous.",
+      "gardien": {
+        "nom": "Seo-ah Yun",
+        "role": "chercheuse en IA",
+        "tenue": "#4a6aa5",
+        "accent": "#d6e2f5",
+        "accessoire": "casque",
+        "accueil": "Salle de l'Esprit. Ces machines ont appris à penser avec nous. Besoin d'un coup de pouce ? Parlez-moi.",
+        "fait": "Le saviez-vous ? Le mot « robot » vient du tchèque « robota », la corvée. Il est apparu en 1920 dans la pièce R.U.R. de Karel Čapek, et c'est son frère Josef qui l'avait trouvé."
+      }
+    },
+    {
+      "id": "horizons",
+      "titre": "Salle des Horizons",
+      "theme": "Mobilité et Espace",
+      "decennie": "2030 — 2044",
+      "couleur": "#c45d3a",
+      "intro": "Des voitures volantes aux premiers villages martiens, l'espace est devenu habitable.",
+      "defi": "Après la Lune, Mars. Après l'avion, le vol urbain. L'ailleurs est devenu quotidien.",
+      "voix": "Salle des Horizons. De nos rues aux plaines de Mars, nous avons appris à nous déplacer autrement.",
+      "gardien": {
+        "nom": "Inès Taleb",
+        "role": "astronaute",
+        "tenue": "#c45d3a",
+        "accent": "#f1ede4",
+        "accessoire": "casque-spatial",
+        "accueil": "Salle des Horizons, de nos rues jusqu'à Mars. Si vous bloquez, je vous donne un indice.",
+        "fait": "Le saviez-vous ? Une journée martienne, qu'on appelle un sol, dure environ 24 heures et 39 minutes."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "corail-renaissance",
+      "salle": "climat",
+      "annee": 2028,
+      "titre": "Le Corail Renaissance",
+      "visuel": "corail",
+      "resume": "Des barrières de corail ressemées génétiquement pour résister à la chaleur des océans.",
+      "histoire": "Après la mort massive de la Grande Barrière, des biologistes australiens sélectionnent des coraux tolérants à la chaleur et les replantent par drones sous-marins. En dix ans, trente pour cent du récif revit.",
+      "impact": "Les océans redeviennent habitables pour mille espèces qui en dépendaient.",
+      "inventeur": "Alliance Océan Vivant"
+    },
+    {
+      "id": "ville-eponge",
+      "salle": "climat",
+      "annee": 2033,
+      "titre": "La Ville Éponge",
+      "visuel": "ville",
+      "resume": "Des villes conçues pour absorber les pluies torrentielles au lieu d'inonder.",
+      "histoire": "Toits végétalisés, chaussées perméables, parcs creusés en bassins : des mégapoles chinoises puis européennes se transforment pour absorber les orages de plus en plus violents.",
+      "impact": "Les inondations urbaines, qui tuaient chaque été, deviennent rares.",
+      "inventeur": "Collectif Terre Perméable"
+    },
+    {
+      "id": "voile-solaire",
+      "salle": "climat",
+      "annee": 2041,
+      "titre": "La Voile Solaire L1",
+      "visuel": "voile",
+      "resume": "Un bouclier spatial au point de Lagrange qui filtre 1 % du Soleil pour refroidir la Terre.",
+      "histoire": "Après la canicule de 2039, une coalition mondiale déploie un maillage de films réfléchissants entre la Terre et le Soleil. La température baisse de 0,6 °C en trois ans, le temps de décarboner.",
+      "impact": "Un répit de quinze ans gagné sur le dérèglement climatique.",
+      "inventeur": "Mission Umbra"
+    },
+    {
+      "id": "cortex-v1",
+      "salle": "corps",
+      "annee": 2029,
+      "titre": "L'Implant Cortex V1",
+      "visuel": "implant",
+      "resume": "Une puce rétinienne qui rend la vue aux personnes aveugles de naissance.",
+      "histoire": "Un réseau de 25 000 micro-électrodes implanté dans le cortex visuel transmet au cerveau les images d'une caméra. Après trois mois d'apprentissage, les patients reconnaissent des visages.",
+      "impact": "Cent mille personnes retrouvent la vue dans les dix ans qui suivent.",
+      "inventeur": "Projet Lumina"
+    },
+    {
+      "id": "crispr-v3",
+      "salle": "corps",
+      "annee": 2034,
+      "titre": "La Thérapie CRISPR-V3",
+      "visuel": "adn",
+      "resume": "Une injection unique corrige le gène responsable de la drépanocytose.",
+      "histoire": "Après dix ans d'essais cliniques, la troisième génération de ciseaux moléculaires devient si précise qu'elle traite la drépanocytose en une seule séance, pour le prix d'un vaccin.",
+      "impact": "Des millions de malades guéris, principalement en Afrique subsaharienne.",
+      "inventeur": "Consortium Hémoglobine"
+    },
+    {
+      "id": "exosquelette-plume",
+      "salle": "corps",
+      "annee": 2040,
+      "titre": "L'Exosquelette Plume",
+      "visuel": "exo",
+      "resume": "Un tissu intelligent qui rend la marche à ceux qui l'avaient perdue.",
+      "histoire": "Léger comme un collant, l'exosquelette souple détecte l'intention de mouvement et amplifie les muscles affaiblis. Des personnes paraplégiques marchent à nouveau en quelques jours.",
+      "impact": "Le handicap moteur n'est plus une fatalité pour qui y a accès.",
+      "inventeur": "Atelier Phalange"
+    },
+    {
+      "id": "sophia",
+      "salle": "esprit",
+      "annee": 2027,
+      "titre": "Sophia, première IA médicale",
+      "visuel": "ia",
+      "resume": "Une IA qui aide les médecins à diagnostiquer, sans jamais décider à leur place.",
+      "histoire": "Déployée dans cent hôpitaux français, Sophia lit les scanners en quelques secondes, propose des pistes au radiologue et apprend de ses corrections. Les erreurs de diagnostic chutent de moitié.",
+      "impact": "Un diagnostic plus rapide pour des millions de patients, sans remplacer les soignants.",
+      "inventeur": "Hôpital Public Augmenté"
+    },
+    {
+      "id": "babel",
+      "salle": "esprit",
+      "annee": 2031,
+      "titre": "Babel, traducteur universel",
+      "visuel": "babel",
+      "resume": "Un écouteur qui traduit deux cents langues en direct, hors ligne et sans collecte.",
+      "histoire": "Développé par un consortium de linguistes, il inclut des langues rares que les grandes plateformes ignoraient. Il fonctionne sans internet et ne conserve aucune donnée.",
+      "impact": "Des langues menacées sont documentées, des personnes isolées retrouvent la parole.",
+      "inventeur": "Projet Babel Libre"
+    },
+    {
+      "id": "atlas",
+      "salle": "esprit",
+      "annee": 2039,
+      "titre": "Atlas, IA généraliste frugale",
+      "visuel": "atlas",
+      "resume": "La première IA aussi polyvalente qu'un humain, et dix fois plus sobre que ses aînées.",
+      "histoire": "Loin de la course aux modèles géants, Atlas est frugale : elle tient sur un ordinateur de bureau et consomme autant qu'une ampoule. Elle redéfinit ce qu'on attend d'une intelligence artificielle.",
+      "impact": "L'IA cesse d'être une ressource rare, contrôlée par quelques entreprises.",
+      "inventeur": "Alliance Sobriété Numérique"
+    },
+    {
+      "id": "aera-1",
+      "salle": "horizons",
+      "annee": 2030,
+      "titre": "Aera-1, première voiture volante",
+      "visuel": "aera",
+      "resume": "Un petit véhicule électrique à décollage vertical, silencieux et autonome.",
+      "histoire": "Testée d'abord à Dubaï puis à São Paulo, Aera-1 traverse les villes embouteillées à cent mètres d'altitude. Les trajets urbains de longue distance sont réinventés.",
+      "impact": "La circulation au sol se dégage, les embouteillages redeviennent gérables.",
+      "inventeur": "Atelier Ciel de Ville"
+    },
+    {
+      "id": "mars-village",
+      "salle": "horizons",
+      "annee": 2036,
+      "titre": "Le Village Olympia",
+      "visuel": "mars",
+      "resume": "Les premiers Terriens à vivre un an entier sur Mars, au pied du mont Olympe.",
+      "histoire": "Huit astronautes de six nations s'installent dans trois modules imprimés sur place à partir de régolithe. Ils ouvrent la voie à une présence humaine durable.",
+      "impact": "Mars devient une destination scientifique, plus une utopie lointaine.",
+      "inventeur": "Mission Olympia"
+    },
+    {
+      "id": "atmos-mars",
+      "salle": "horizons",
+      "annee": 2044,
+      "titre": "Le Jardin d'Olympia",
+      "visuel": "jardin",
+      "resume": "La première serre martienne qui nourrit son équipage sans ravitaillement terrestre.",
+      "histoire": "Un dôme autonome, chauffé par géothermie et irrigué par la glace sous-sol, produit assez de légumes pour nourrir seize personnes. L'autonomie alimentaire martienne est atteinte.",
+      "impact": "Mars cesse de dépendre de la Terre pour sa subsistance.",
+      "inventeur": "Mission Olympia II"
+    }
+  ]
+}
